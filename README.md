@@ -116,19 +116,22 @@ When a snake crashes, the game saves the high score and shows the Game Over scre
 
 ## Guide
 
-Download the repo
-Unzip
-Open with Visual Studio 2026
-Open Solution Explorer
-Go to Root->Build Customizations 
-**check masm**
-Add the following files from Repo to source files
--> logic.asm
--> ui.asm
--> data.asm
--> debug.asm (for self tests)
--> main.asm
-F5 to run
+Follow these steps to set up and run the game:
+
+1. **Download** the repo.
+2. **Unzip** it.
+3. **Open** it with **Visual Studio 2026**.
+4. Open **Solution Explorer**.
+5. Go to **Root → Build Customizations**.
+6. ✅ **Check `masm`**.
+7. Add the following files from the repo to **Source Files**:
+   - `logic.asm`
+   - `ui.asm`
+   - `data.asm`
+   - `debug.asm` *(for self tests)*
+   - `main.asm`
+8. Press **`F5`** to run. 🎮
+
 ---
 
 ## Team
